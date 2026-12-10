@@ -1,26 +1,7 @@
-# BÁO CÁO ĐỒ ÁN MÔN HỌC
-## LẬP TRÌNH PYTHON NÂNG CAO
-### Đề tài: Website bán hoa trực tuyến (Flora Flower Boutique)
 
----
-
-## THÔNG TIN CHUNG
-
-* **Cơ sở đào tạo:** TRƯỜNG ĐẠI HỌC VĂN LANG
-* **Khoa:** KHOA CÔNG NGHỆ THÔNG TIN
-* **Môn học:** Lập trình Python Nâng cao
-* **Mã học phần:** `71ITSE31003` – **Nhóm lớp:** `253_71ITSE31003_01`
-* **Giảng viên hướng dẫn:** ThS. Nguyễn Thị Mỹ Linh
-* **Nhóm sinh viên thực hiện:** [Cần bổ sung: Nhóm ...]
-
-| STT | Mã số sinh viên (MSSV) | Họ và tên sinh viên | Nhiệm vụ chính phụ trách | Tỷ lệ đóng góp |
-| :---: | :---: | :---: | :--- | :---: |
-| 1 | [Cần bổ sung] | [Cần bổ sung] | Kiến trúc ứng dụng Flask, Models CSDL SQLAlchemy, Tầng Dịch vụ Email | [Cần bổ sung] |
-| 2 | [Cần bổ sung] | [Cần bổ sung] | Routes, Blueprints, Form Validation (Flask-WTF), Logic Giỏ hàng & Đơn hàng | [Cần bổ sung] |
-| 3 | [Cần bổ sung] | [Cần bổ sung] | Giao diện Jinja2 (Storefront & Dashboard), REST API (CLO3), Bộ kiểm thử tự động | [Cần bổ sung] |
 
 * **Email nhận thông báo đơn hàng của Chủ shop:** `phuongtruong121204@gmail.com`
-* **Thời gian thực hiện:** Học kỳ 2 – Năm học 2025–2026
+
 
 ---
 
